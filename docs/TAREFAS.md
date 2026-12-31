@@ -4,9 +4,7 @@ Uma tarefa por sessão de IA. Ao concluir, mover para "Concluídas" com a data.
 
 ## Agora
 
-- [ ] Fork do JobNavigator para a conta do usuário e clone no PC (Windows + Docker Desktop)
-- [ ] Adicionar este kit (AGENTS.md + docs/) ao fork e fazer o primeiro commit
-- [ ] Subir com Docker Compose e confirmar que o dashboard abre
+- [ ] Subir o sistema (Docker Compose na nuvem ou num PC) e confirmar que o dashboard abre
 
 ## Depois
 
@@ -20,3 +18,4 @@ Uma tarefa por sessão de IA. Ao concluir, mover para "Concluídas" com a data.
 ## Concluídas
 
 - [x] 30/12/2026 — Análise do repositório e criação deste kit de continuidade
+- [x] 30/12/2026 — Fork criado em mrnbiel/JobNavigator e kit adicionado ao fork (commit na main)
