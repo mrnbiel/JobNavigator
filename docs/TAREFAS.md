@@ -13,7 +13,6 @@ Uma tarefa por sessão de IA. Ao concluir, mover para "Concluídas" com a data.
 - [ ] Avaliar fontes brasileiras (Gupy primeiro) seguindo o guia em CONTRIBUTING.md
 - [ ] Traduzir interface e textos principais para português
 - [ ] Avaliar provedor Groq/Gemini API direto se o limite gratuito apertar
-- [ ] Configurar alertas no Telegram
 
 ## Concluídas
 
